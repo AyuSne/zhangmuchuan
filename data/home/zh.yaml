@@ -55,6 +55,8 @@ series:
       blurb: 从信息获取成本与五条硬约束出发，推导科研智能体的架构、实验室 Harness 造法与长期竞争壁垒。
     - name: 显微成像中的 AI：生物成像指南
       blurb: 《AI in Microscopy》中文译文，介绍人工智能在生物成像中的基础、应用与评估。
+    - name: 从第一性原理看 AI 与显微成像
+      blurb: 从光子预算到智能体工具调用，推导 AI 辅助显微成像的能力与科研边界。
 
 translations:
   index: "03"
